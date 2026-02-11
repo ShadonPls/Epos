@@ -1,0 +1,6 @@
+@Epos_HostAddress = http://localhost:5285
+
+GET {{Epos_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
