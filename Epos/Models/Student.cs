@@ -27,13 +27,14 @@ namespace Epos.Models
         private readonly List<ConsultationResult> consultationResults = new();
         public IReadOnlyCollection<ConsultationResult> ConsultationResults => consultationResults.AsReadOnly();
 
-        public Student(string lastName, string firstName, string? middleName, Group group)
+        public Student(string lastName, string firstName, string? middleName, Group group, int userId)
         {
             LastName = lastName;
             FirstName = firstName;
             MiddleName = middleName;
             Group = group;
             GroupId = group.Id;
+            UserId = userId;
         }
 
         public void UpdatePersonalData(string lastName, string firstName, string? middleName)

@@ -63,7 +63,7 @@ public class StudentService : IStudentService
         if (group == null)
             throw new KeyNotFoundException($"Группа с ID {request.GroupId} не найдена.");
 
-        var student = new Student(request.LastName, request.FirstName, request.MiddleName, group);
+        var student = new Student(request.LastName, request.FirstName, request.MiddleName, group, request.userId);
         _dbContext.Students.Add(student);
 
         await _dbContext.SaveChangesAsync(cancellationToken);

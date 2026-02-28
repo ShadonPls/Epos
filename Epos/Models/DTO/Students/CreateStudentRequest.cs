@@ -4,6 +4,7 @@
     string LastName,
     string FirstName,
     string? MiddleName,
-    int GroupId
+    int GroupId,
+    int userId
 );
 }
